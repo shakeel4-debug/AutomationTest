@@ -1,7 +1,7 @@
 package org.example.base;
 
-import com.automationexercise.pages.*;
-import com.automationexercise.utils.ConfigReader;
+import org.example.pages.*;
+import org.example.utils.ConfigReader;
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -9,6 +9,8 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.BeforeClass;
+
+import java.time.Duration;
 
 public class BaseTest {
     protected WebDriver driver;
